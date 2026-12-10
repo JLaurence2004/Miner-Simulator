@@ -228,11 +228,12 @@ First Come, First Served is a non-preemptive CPU scheduling algorithm that execu
 
 **Example:**
 
-| Process | Ore | Arival | Burst Time |
-| P1 | Amethyst | 1 | 20 seconds |
-| P2 | Gold | 2 |17 seconds |
-| P3 | Silver | 3 |14 seconds |
-| P4 | Copper | 4 |3 seconds |
+| Process | Ore       | Arrival Time | Burst Time |
+|---------|-----------|--------------|------------|
+| P1      | Amethyst  | 1            | 20 seconds |
+| P2      | Gold      | 2            | 17 seconds |
+| P3      | Silver    | 3            | 14 seconds |
+| P4      | Copper    | 4            | 3 seconds  |
 
 **Execution Order:**
 
