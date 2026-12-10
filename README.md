@@ -315,4 +315,3 @@ Bachelor of Science in Computer Science Student
 *Miner Simulator — An interactive approach to understanding CPU scheduling through game-based simulation.*.
 
 
-[![Watch Gameplay Demo](https://img.shields.io/badge/Watch-Gameplay%20Demo-red?style=for-the-badge)](new-game-project/assets/simple_demo.mp4)
