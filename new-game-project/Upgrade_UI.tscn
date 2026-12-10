@@ -1,0 +1,189 @@
+[gd_scene load_steps=10 format=3 uid="uid://dwsy2pi5nmn7y"]
+
+[ext_resource type="Script" uid="uid://libl8k1ghqds" path="res://upgrade_ui.gd" id="1_iwvm4"]
+[ext_resource type="Texture2D" uid="uid://dhlubmvleav1h" path="res://inventory/inventory-background.png" id="1_qkriu"]
+[ext_resource type="PackedScene" uid="uid://by6y476d4jyje" path="res://player_speed_upg.tscn" id="2_iwvm4"]
+[ext_resource type="PackedScene" uid="uid://cqmjuvt7qu555" path="res://ore_drop_chance_upg.tscn" id="4_flw1p"]
+[ext_resource type="PackedScene" uid="uid://ukky8estvx0x" path="res://ore_process_upg.tscn" id="5_yrky6"]
+[ext_resource type="PackedScene" uid="uid://dige0fi1qjtgd" path="res://coin_gains_upg.tscn" id="7_mu7ri"]
+[ext_resource type="FontFile" uid="uid://bjhjeiurusik5" path="res://assets/Background/Decor/PixelOperator8-Bold.ttf" id="7_yrky6"]
+[ext_resource type="FontFile" uid="uid://b55gs5vo8ex37" path="res://assets/Background/Decor/PixelOperator8.ttf" id="8_d8pwn"]
+[ext_resource type="Script" uid="uid://tra0pwo7j3ic" path="res://button.gd" id="9_4w4mb"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 76.0
+offset_top = 10.0
+offset_right = 77.0
+offset_bottom = 10.0
+script = ExtResource("1_iwvm4")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 9.562
+anchor_right = 9.562
+offset_left = -58.562
+offset_top = 69.0
+offset_right = 174.438
+offset_bottom = 219.0
+texture = ExtResource("1_qkriu")
+patch_margin_left = 6
+patch_margin_top = 6
+patch_margin_right = 6
+patch_margin_bottom = 6
+
+[node name="GridContainer" type="GridContainer" parent="NinePatchRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 65.0
+offset_top = 16.0
+offset_right = 65.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="UpgradePanel" parent="NinePatchRect/GridContainer" instance=ExtResource("2_iwvm4")]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="NinePatchRect/GridContainer/UpgradePanel"]
+layout_mode = 0
+offset_left = -57.0
+offset_top = -5.0
+offset_right = -4.0
+offset_bottom = 46.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_yrky6")
+theme_override_font_sizes/font_size = 8
+text = "player
+speed"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="UpgradePanel2" parent="NinePatchRect/GridContainer" instance=ExtResource("4_flw1p")]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="NinePatchRect/GridContainer/UpgradePanel2"]
+layout_mode = 0
+offset_left = -59.0
+offset_top = -7.0
+offset_right = -4.0
+offset_bottom = 44.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_yrky6")
+theme_override_font_sizes/font_size = 8
+text = "ore 
+chance"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="UpgradePanel3" parent="NinePatchRect/GridContainer" instance=ExtResource("5_yrky6")]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="NinePatchRect/GridContainer/UpgradePanel3"]
+layout_mode = 0
+offset_left = -59.0
+offset_top = -5.0
+offset_right = -4.0
+offset_bottom = 46.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_yrky6")
+theme_override_font_sizes/font_size = 8
+text = "furnace
+speed"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="UpgradePanel4" parent="NinePatchRect/GridContainer" instance=ExtResource("7_mu7ri")]
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="NinePatchRect/GridContainer/UpgradePanel4"]
+layout_mode = 0
+offset_left = -58.0
+offset_top = -8.0
+offset_right = -3.0
+offset_bottom = 43.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_yrky6")
+theme_override_font_sizes/font_size = 8
+text = "coin
+gain"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 421.0
+offset_top = 25.0
+offset_right = 434.0
+offset_bottom = 56.0
+text = "
+"
+flat = true
+script = ExtResource("9_4w4mb")
+
+[node name="NinePatchRect2" type="NinePatchRect" parent="Button"]
+layout_mode = 0
+offset_left = -235.0
+offset_top = 44.0
+offset_right = -47.0
+offset_bottom = 194.0
+texture = ExtResource("1_qkriu")
+patch_margin_left = 6
+patch_margin_top = 6
+patch_margin_right = 6
+patch_margin_bottom = 6
+
+[node name="GridContainer" type="GridContainer" parent="Button/NinePatchRect2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 6.0
+offset_right = 177.0
+offset_bottom = 130.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Button/NinePatchRect2/GridContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("8_d8pwn")
+theme_override_font_sizes/font_size = 8
+text = "
+Player speed:Increase 
+movement for 10 per level"
+
+[node name="Label2" type="Label" parent="Button/NinePatchRect2/GridContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("8_d8pwn")
+theme_override_font_sizes/font_size = 8
+text = "
+Ore chance:Increase the drop
+chance of every ore"
+
+[node name="Label3" type="Label" parent="Button/NinePatchRect2/GridContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("8_d8pwn")
+theme_override_font_sizes/font_size = 8
+text = "
+Furnace speed: Lower BT by 1
+every level for all ores"
+
+[node name="Label4" type="Label" parent="Button/NinePatchRect2/GridContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("8_d8pwn")
+theme_override_font_sizes/font_size = 8
+text = "
+Coin gain:Increase the coins
+collected for every ore"
+
+[connection signal="button_down" from="Button" to="Button" method="_on_button_down"]
+[connection signal="button_up" from="Button" to="Button" method="_on_button_up"]

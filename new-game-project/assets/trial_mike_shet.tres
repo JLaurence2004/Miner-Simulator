@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="InvItem" load_steps=2 format=3 uid="uid://bb35lkf3ays7"]
+
+[ext_resource type="Script" uid="uid://dykljx78ucdy8" path="res://inventory/inventory_item.gd" id="1_w3211"]
+
+[resource]
+script = ExtResource("1_w3211")
+name = "sad"
+BT = 0
+Prio = ""
+coin = 0
+metadata/_custom_type_script = "uid://dykljx78ucdy8"

@@ -1,0 +1,50 @@
+[gd_scene load_steps=4 format=3 uid="uid://cwepc3xxrn7j"]
+
+[ext_resource type="Script" uid="uid://cli0f88jc4xvt" path="res://assets/warehouse_inv.gd" id="1_hbs5r"]
+[ext_resource type="Texture2D" uid="uid://dhlubmvleav1h" path="res://inventory/inventory-background.png" id="2_p0byc"]
+[ext_resource type="PackedScene" uid="uid://b1p6sasmaqsun" path="res://inventory/inv_ui_slot.tscn" id="3_q13kb"]
+
+[node name="Inv_UI" type="Control"]
+custom_minimum_size = Vector2(86, 29)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 86.0
+offset_bottom = 29.0
+script = ExtResource("1_hbs5r")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+layout_mode = 0
+offset_right = 86.0
+offset_bottom = 29.0
+texture = ExtResource("2_p0byc")
+patch_margin_left = 6
+patch_margin_top = 6
+patch_margin_right = 6
+patch_margin_bottom = 6
+
+[node name="GridContainer" type="GridContainer" parent="NinePatchRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -38.0
+offset_top = -8.5
+offset_right = 38.0
+offset_bottom = 7.5
+grow_horizontal = 2
+grow_vertical = 2
+columns = 5
+
+[node name="inv_ui_slot1" parent="NinePatchRect/GridContainer" instance=ExtResource("3_q13kb")]
+layout_mode = 2
+
+[node name="inv_ui_slot2" parent="NinePatchRect/GridContainer" instance=ExtResource("3_q13kb")]
+layout_mode = 2
+
+[node name="inv_ui_slot3" parent="NinePatchRect/GridContainer" instance=ExtResource("3_q13kb")]
+layout_mode = 2
+
+[node name="inv_ui_slot4" parent="NinePatchRect/GridContainer" instance=ExtResource("3_q13kb")]
+layout_mode = 2

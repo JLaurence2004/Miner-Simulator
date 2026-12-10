@@ -1,0 +1,82 @@
+[gd_scene load_steps=10 format=3 uid="uid://dm2ceqg17wjby"]
+
+[ext_resource type="Texture2D" uid="uid://qxrhabp4qt1i" path="res://assets/Furniture/Furnace.png" id="1_qm2id"]
+[ext_resource type="Script" uid="uid://r32ajwsagvd0" path="res://scene/warehouse.gd" id="1_yw5uv"]
+[ext_resource type="Resource" uid="uid://ca8dbirqa75m5" path="res://assets/warehouse_inv.tres" id="2_evy48"]
+[ext_resource type="PackedScene" uid="uid://cwepc3xxrn7j" path="res://assets/warehouse_inv.tscn" id="4_rgeha"]
+[ext_resource type="AudioStream" uid="uid://c2t22rbxpspuc" path="res://assets/Background/SFX/furnace.mp3" id="5_o5bsp"]
+[ext_resource type="Texture2D" uid="uid://bfl34beyj2hiq" path="res://assets/Items/Coin.png" id="6_kwy1p"]
+[ext_resource type="Script" uid="uid://ctslmehm44nko" path="res://scene/sprite_2d_2.gd" id="7_4ycbs"]
+[ext_resource type="FontFile" uid="uid://b55gs5vo8ex37" path="res://assets/Background/Decor/PixelOperator8.ttf" id="7_jgsqo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yw5uv"]
+size = Vector2(6.125, 22.5)
+
+[node name="Area2D" type="Area2D"]
+script = ExtResource("1_yw5uv")
+warehouse_inv = ExtResource("2_evy48")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(-15, 6, 15, 6, 15, -10, -15, -10)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1.0625, 1.1875)
+texture = ExtResource("1_qm2id")
+
+[node name="Inv_UI" parent="." instance=ExtResource("4_rgeha")]
+offset_left = -43.0
+offset_top = -42.0
+offset_right = 43.0
+offset_bottom = -13.0
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("5_o5bsp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-19, -2)
+shape = SubResource("RectangleShape2D_yw5uv")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+position = Vector2(19, -2)
+shape = SubResource("RectangleShape2D_yw5uv")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="."]
+position = Vector2(-11, 10)
+rotation = 1.5708
+shape = SubResource("RectangleShape2D_yw5uv")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="."]
+position = Vector2(11, -14)
+rotation = 1.5708
+shape = SubResource("RectangleShape2D_yw5uv")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="."]
+position = Vector2(-11, -14)
+rotation = 1.5708
+shape = SubResource("RectangleShape2D_yw5uv")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="."]
+position = Vector2(11, 10)
+rotation = 1.5708
+shape = SubResource("RectangleShape2D_yw5uv")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.839216)
+position = Vector2(-9, 17)
+scale = Vector2(0.8125, 0.8125)
+texture = ExtResource("6_kwy1p")
+script = ExtResource("7_4ycbs")
+
+[node name="Label" type="Label" parent="Sprite2D2"]
+offset_left = 7.38461
+offset_top = -7.38462
+offset_right = 53.3846
+offset_bottom = 15.6154
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("7_jgsqo")
+theme_override_font_sizes/font_size = 16
+text = "0"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

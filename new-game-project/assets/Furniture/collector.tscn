@@ -1,0 +1,32 @@
+[gd_scene load_steps=6 format=3 uid="uid://by8bcbds7sg8i"]
+
+[ext_resource type="Script" uid="uid://c7425wegnpshb" path="res://assets/Furniture/collector.gd" id="1_jakjp"]
+[ext_resource type="Texture2D" uid="uid://ta37ccy0e4ss" path="res://assets/Furniture/Minecart.png" id="1_nmgsq"]
+[ext_resource type="Resource" uid="uid://wjfc620ea6rm" path="res://inventory/cart_inv.tres" id="2_df8df"]
+[ext_resource type="PackedScene" uid="uid://dx4ajk61qnnon" path="res://assets/cart_inv.tscn" id="3_brx14"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jakjp"]
+size = Vector2(14, 13.25)
+
+[node name="collector" type="AnimatableBody2D"]
+script = ExtResource("1_jakjp")
+inv = ExtResource("2_df8df")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-1.19209e-07, -1)
+scale = Vector2(1.16667, 1.16667)
+texture = ExtResource("1_nmgsq")
+region_enabled = true
+region_rect = Rect2(0, 15.978, 15.7374, 15.8603)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -0.625)
+shape = SubResource("RectangleShape2D_jakjp")
+
+[node name="Inv_UI" parent="." instance=ExtResource("3_brx14")]
+offset_left = -40.0
+offset_top = -34.0
+offset_right = 46.0
+offset_bottom = -5.0
+
+[connection signal="ready" from="." to="." method="_on_ready"]

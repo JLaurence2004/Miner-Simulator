@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="InvItem" load_steps=3 format=3 uid="uid://bfkjtaohkmwlw"]
+
+[ext_resource type="Script" uid="uid://dykljx78ucdy8" path="res://inventory/inventory_item.gd" id="1_3kui4"]
+[ext_resource type="Texture2D" uid="uid://bjrxhbamrtdp" path="res://assets/Items/CopperOre.png" id="2_60ryk"]
+
+[resource]
+script = ExtResource("1_3kui4")
+name = "Copper"
+texture = ExtResource("2_60ryk")
+BT = 3
+Prio = "common"
+coin = 1
+metadata/_custom_type_script = "uid://dykljx78ucdy8"

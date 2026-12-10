@@ -1,0 +1,71 @@
+[gd_scene load_steps=9 format=3 uid="uid://by6y476d4jyje"]
+
+[ext_resource type="Texture2D" uid="uid://ddtm2vxbsn43j" path="res://assets/UI/epmy_100x_10y.PNG" id="1_qwl7h"]
+[ext_resource type="Texture2D" uid="uid://sxi681j3njq" path="res://assets/UI/sprites_green.PNG" id="2_cmow1"]
+[ext_resource type="Texture2D" uid="uid://cn8kl3ue5rm26" path="res://assets/UI/X.png" id="3_cmow1"]
+[ext_resource type="Script" uid="uid://cqidou2a8m22i" path="res://player_speed.gd" id="4_qybgv"]
+[ext_resource type="FontFile" uid="uid://b55gs5vo8ex37" path="res://assets/Background/Decor/PixelOperator8.ttf" id="5_8wrjl"]
+[ext_resource type="Texture2D" uid="uid://bfl34beyj2hiq" path="res://assets/Items/Coin.png" id="6_nxwi5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qybgv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8wrjl"]
+
+[node name="UpgradePanel" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+size_flags_vertical = 3
+
+[node name="UpgradeBar" type="TextureProgressBar" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_right = 100.0
+offset_bottom = 10.0
+grow_horizontal = 2
+max_value = 10.0
+rounded = true
+nine_patch_stretch = true
+texture_under = ExtResource("1_qwl7h")
+texture_progress = ExtResource("2_cmow1")
+
+[node name="player_speed" type="Button" parent="."]
+layout_mode = 0
+offset_left = 97.0
+offset_top = -7.0
+offset_right = 121.0
+offset_bottom = 17.0
+theme_override_colors/icon_pressed_color = Color(0.52, 0.52, 0.52, 0.227451)
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qybgv")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_8wrjl")
+icon = ExtResource("3_cmow1")
+flat = true
+script = ExtResource("4_qybgv")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -8.0
+offset_right = 100.0
+theme_override_fonts/font = ExtResource("5_8wrjl")
+theme_override_font_sizes/font_size = 8
+text = "0/10"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 132.0
+offset_right = 231.0
+offset_bottom = 8.0
+theme_override_fonts/font = ExtResource("5_8wrjl")
+theme_override_font_sizes/font_size = 8
+text = "0"
+autowrap_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(125, 4)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("6_nxwi5")
+
+[connection signal="pressed" from="player_speed" to="player_speed" method="_on_pressed"]

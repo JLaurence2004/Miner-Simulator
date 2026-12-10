@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="InvItem" load_steps=3 format=3 uid="uid://db5bfntmprumk"]
+
+[ext_resource type="Script" uid="uid://dykljx78ucdy8" path="res://inventory/inventory_item.gd" id="1_77sgc"]
+[ext_resource type="Texture2D" uid="uid://oe1mwrlf2oj3" path="res://assets/Items/SilverOre.png" id="2_vyhlb"]
+
+[resource]
+script = ExtResource("1_77sgc")
+name = "Silver"
+texture = ExtResource("2_vyhlb")
+BT = 14
+Prio = "rare"
+coin = 10
+metadata/_custom_type_script = "uid://dykljx78ucdy8"

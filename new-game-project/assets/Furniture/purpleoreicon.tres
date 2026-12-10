@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="InvItem" load_steps=3 format=3 uid="uid://dl63e0sd17gyy"]
+
+[ext_resource type="Script" uid="uid://dykljx78ucdy8" path="res://inventory/inventory_item.gd" id="1_xa6ep"]
+[ext_resource type="Texture2D" uid="uid://bd4w0aoietlds" path="res://assets/Items/PurpleOre.png" id="2_uhl77"]
+
+[resource]
+script = ExtResource("1_xa6ep")
+name = "Amethyst"
+texture = ExtResource("2_uhl77")
+BT = 20
+Prio = "legend"
+coin = 1000
+metadata/_custom_type_script = "uid://dykljx78ucdy8"

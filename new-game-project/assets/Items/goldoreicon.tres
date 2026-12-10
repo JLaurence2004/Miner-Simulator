@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="InvItem" load_steps=3 format=3 uid="uid://dir6bbbfvo06i"]
+
+[ext_resource type="Script" uid="uid://dykljx78ucdy8" path="res://inventory/inventory_item.gd" id="1_457t1"]
+[ext_resource type="Texture2D" uid="uid://ckc7vplqmqp5d" path="res://assets/Items/GoldOre.png" id="2_yhvr4"]
+
+[resource]
+script = ExtResource("1_457t1")
+name = "Gold"
+texture = ExtResource("2_yhvr4")
+BT = 17
+Prio = "epic"
+coin = 100
+metadata/_custom_type_script = "uid://dykljx78ucdy8"
