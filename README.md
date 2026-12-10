@@ -230,14 +230,14 @@ First Come, First Served is a non-preemptive CPU scheduling algorithm that execu
 
 | Process | Ore       | Arrival Time | Burst Time |
 |---------|-----------|--------------|------------|
-| P1      | Amethyst  | 1            | 20 seconds |
-| P2      | Gold      | 2            | 17 seconds |
-| P3      | Silver    | 3            | 14 seconds |
-| P4      | Copper    | 4            | 3 seconds  |
+| P1      | Gold  | 1            | 17 seconds |
+| P2      | Amethyst      | 2            | 20 seconds |
+| P3      | Copper    | 3            | 3 seconds |
+| P4      | Silver    | 4            | 14 seconds  |
 
 **Execution Order:**
 
-`Amethyst → Gold → Silver → Copper`
+`Gold → Amethyst → Copper → Silver`
 
 ### 2. Non-Preemptive Priority Scheduling (NPPS)
 
