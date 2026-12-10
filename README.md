@@ -230,10 +230,10 @@ First Come, First Served is a non-preemptive CPU scheduling algorithm that execu
 
 | Process | Ore | Burst Time |
 |---|---|---:|
-| P1 | Copper | 3 seconds |
+| P1 | Amethyst | 20 seconds |
 | P2 | Gold | 17 seconds |
 | P3 | Silver | 14 seconds |
-| P4 | Amethyst | 20 seconds |
+| P4 | Copper | 3 seconds |
 
 **Execution Order:**
 
@@ -256,10 +256,10 @@ In Miner Simulator, priority is determined by ore rarity. Legendary ores receive
 
 | Process | Ore | Priority | Burst Time |
 |---|---|---|---:|
-| P1 | Copper | Common | 3 seconds |
 | P2 | Gold | Epic | 17 seconds |
+| P1 | Amethyst | Legendary | 20 seconds |
+| P4 | Copper | Common | 3 seconds |
 | P3 | Silver | Rare | 14 seconds |
-| P4 | Amethyst | Legendary | 20 seconds |
 
 **Execution Order:**
 
